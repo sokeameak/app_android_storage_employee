@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Data Storage</string>
+    <string name="title_main">Data Storage App</string>
+    <string name="btn_employee_management">Employee Management</string>
+    <string name="search_hint">Search employees...</string>
+    <string name="add_employee_desc">Add Employee</string>
+    <string name="menu_edit">Edit</string>
+    <string name="menu_delete">Delete</string>
+    <string name="hint_name">Name</string>
+    <string name="hint_department">Department</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_salary">Salary</string>
+    <string name="btn_save">Save Employee</string>
+    <string name="title_add_employee">Add Employee</string>
+    <string name="title_edit_employee">Edit Employee</string>
+    <string name="msg_fill_all">Please fill all fields</string>
+    <string name="msg_saved">Employee saved</string>
+    <string name="msg_deleted">Employee deleted</string>
+</resources>
